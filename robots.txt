@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ddakarmajeevi2026.in/sitemap.xml
